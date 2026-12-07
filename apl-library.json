@@ -1,0 +1,20 @@
+{
+  "name": "timecode",
+  "package": "timecode",
+  "version": "1.0.0",
+  "title": "مكتبة timecode — مكتبة timecode للغة APL للغة APL",
+  "description": "مكتبة timecode للغة APL. كلمات عربية للغة APL تلف حزمة timecode.",
+  "entry": "timecode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "timecode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "timecode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-timecode"
+}
