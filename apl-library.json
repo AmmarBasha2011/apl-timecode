@@ -3,7 +3,7 @@
  "package": "timecode",
  "version": "1.0.0",
  "title": "مكتبة timecode للغة APL",
- "description": "مكتبة timecode للغة APL. كلمات عربية للغة APL تلف حزمة timecode.",
+ "description": "حساب أكواد SMPTE الزمنية بأسماء عربية: الإطارات والتحويل.",
  "entry": "timecode_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
